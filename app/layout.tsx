@@ -5,7 +5,6 @@ export const metadata: Metadata = {
   title: "ALTMANMUSKFLIPPENING | The Relationship Index",
   description:
     "Two tech titans. Two relationship metrics. One extremely unserious index.",
-  metadataBase: new URL("https://altmanmuskflippening.vercel.app"),
   openGraph: {
     title: "ALTMANMUSKFLIPPENING",
     description: "The Relationship Index",
