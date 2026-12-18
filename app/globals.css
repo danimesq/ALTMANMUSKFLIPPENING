@@ -82,6 +82,20 @@ footer { border-top: 1px solid var(--ink); padding: 25px 0 35px; display: flex; 
 footer p { color: var(--muted); font-size: 10px; line-height: 1.6; }
 .footer-date { color: var(--muted); font: 9px 'DM Mono', monospace; white-space: nowrap; }
 
+
+.controversy-heading { margin-top: 110px; }
+.controversy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.controversy-card { border: 1px solid var(--line); padding: 25px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+.controversy-card.grimes-card { background: #e6e3d9; }
+.controversy-card.sam-card { background: #e5e9ef; }
+.controversy-number { font: 9px 'DM Mono', monospace; letter-spacing: .08em; color: var(--muted); }
+.controversy-card h3 { font: 600 clamp(23px, 2.7vw, 34px)/1.05 'Space Grotesk', sans-serif; letter-spacing: -.055em; margin: 27px 0 12px; }
+.controversy-card p { color: var(--muted); font-size: 12px; line-height: 1.7; margin: 0 0 22px; }
+.controversy-card a { margin-top: auto; font: 9px 'DM Mono', monospace; letter-spacing: .06em; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.controversy-card a:hover { color: var(--red); }
+.editorial-note { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); padding: 18px 0; margin: 24px 0 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.editorial-note strong { color: var(--ink); font: 9px 'DM Mono', monospace; letter-spacing: .08em; margin-right: 10px; }
+
 @media (max-width: 760px) {
   main { padding: 0 5%; }
   .topbar { height: 58px; }
@@ -100,6 +114,9 @@ footer p { color: var(--muted); font-size: 10px; line-height: 1.6; }
   .benchmarks { border-left: 0; border-top: 1px solid #c8c5bb; padding: 25px 0 0; }
   .timeline article { grid-template-columns: 90px 1fr; gap: 12px; }
   .timeline-type { display: none; }
+  .controversy-heading { margin-top: 75px; }
+  .controversy-grid { grid-template-columns: 1fr; }
+  .controversy-card { padding: 22px; }
   .sources-section { margin: 75px 0 65px; }
   footer { align-items: start; flex-wrap: wrap; }
   footer p { order: 3; flex-basis: 100%; }
