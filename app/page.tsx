@@ -203,7 +203,7 @@ export default function Home() {
         <article className="controversy-card">
           <span className="controversy-number">03 · FAMILY RIFT</span>
           <h3>Vivian Wilson, on her own terms.</h3>
-          <p>Musk's transgender daughter, Vivian Wilson, has publicly rejected his account of their relationship. In 2024, he repeatedly deadnamed and misgendered her in an interview while making claims about her transition. Vivian publicly pushed back. Her identity is not a debate prompt.</p>
+          <p>Musk's transgender daughter with Justine Wilson, Vivian Wilson, has publicly rejected his account of their relationship. In 2024, he repeatedly deadnamed and misgendered her in an interview while making claims about her transition. Vivian publicly pushed back. Her identity is not a debate prompt.</p>
           <a href="https://www.nme.com/news/music/elon-musks-transgender-daughter-vivian-responds-to-fathers-comments-on-woke-mind-virus-grimes-shows-support-3778277" target="_blank" rel="noreferrer">READ THE REPORT ↗</a>
         </article>
 
@@ -229,7 +229,7 @@ export default function Home() {
         </article>
 
         <article className="controversy-card sam-card">
-          <span className="controversy-number">07 · THE ALTmanMUSK FLIPPENING</span>
+          <span className="controversy-number">07 · THE ALTMAN/MUSK FLIPPENING</span>
           <h3>From co-founders to courtroom rivals.</h3>
           <p>Musk sued OpenAI and Sam Altman over the company's shift from its original nonprofit structure. In 2026, the case was dismissed after the jury found it had been filed too late. Musk said he would appeal; the rivalry remains very much part of the public record.</p>
           <a href="https://apnews.com/article/0b9b0bfaffe96f2c930341f52dfe4f8c" target="_blank" rel="noreferrer">READ AP NEWS ↗</a>
