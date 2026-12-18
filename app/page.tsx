@@ -24,6 +24,41 @@ const sources = [
     detail: "Reports the nine-year relationship with Nick Sivo; secondary reference.",
     href: "https://en.wikipedia.org/wiki/Sam_Altman",
   },
+  {
+    label: "The Independent · Grimes",
+    detail: "Grimes asked Musk to turn off his phone after his 2020 pronouns tweet.",
+    href: "https://www.independent.co.uk/arts-entertainment/music/news/grimes-elon-musk-gender-pronoun-tweet-a9637401.html",
+  },
+  {
+    label: "Reuters · Ketamine",
+    detail: "Musk publicly discussed his prescribed ketamine use in a 2024 interview.",
+    href: "https://www.reuters.com/business/healthcare-pharmaceuticals/musk-defends-his-ketamine-use-beneficial-investors-new-video-2024-03-18/",
+  },
+  {
+    label: "NME · Vivian Wilson",
+    detail: "Coverage of Vivian's response to Musk's 2024 remarks and his repeated deadnaming and misgendering.",
+    href: "https://www.nme.com/news/music/elon-musks-transgender-daughter-vivian-responds-to-fathers-comments-on-woke-mind-virus-grimes-shows-support-3778277",
+  },
+  {
+    label: "Reuters · SpaceX workplace lawsuit",
+    detail: "Eight former engineers alleged sexism and retaliation; allegations are not findings of fact.",
+    href: "https://www.investing.com/news/economy/spacex-sued-by-engineers-fired-after-accusing-elon-musk-of-sexism-3481791",
+  },
+  {
+    label: "Pulitzer · Wall Street Journal reporting",
+    detail: "Reporting on Musk's pronatalist campaigning and his approach to having children with employees.",
+    href: "https://www.pulitzer.org/node/staff-wall-street-journal-22",
+  },
+  {
+    label: "Modern Family Law · St. Clair custody case",
+    detail: "Reports the December 2026 resolution; custody and support terms were not made public.",
+    href: "https://www.modernfamilylaw.com/resources/articles/elon-musk-custody-case-resolved/",
+  },
+  {
+    label: "Associated Press · Musk v. OpenAI",
+    detail: "Reports the dismissal of Musk's lawsuit after the jury found it was filed too late.",
+    href: "https://apnews.com/article/0b9b0bfaffe96f2c930341f52dfe4f8c",
+  },
 ];
 
 function MetricCard({
@@ -145,9 +180,67 @@ export default function Home() {
         <article><span className="timeline-year">2023</span><div><h3>Altman + Mulherin</h3><p>Married in 2023; the wedding became public in January 2024.</p></div><span className="timeline-type">MARRIAGE</span></article>
       </section>
 
+      <section className="section-heading controversy-heading">
+        <div><span className="eyebrow">04 / THE ELON EXTENDED UNIVERSE</span><h2>Beyond the scoreboard.</h2></div>
+        <p>The relationship index is unserious. The public record is not. A source-led collection of controversies, disputes and unusually revealing footnotes.</p>
+      </section>
+
+      <section className="controversy-grid">
+        <article className="controversy-card grimes-card">
+          <span className="controversy-number">01 · THE PHONE CALL</span>
+          <h3>“Please turn off your phone.”</h3>
+          <p>After Musk posted “Pronouns suck” in July 2020, Grimes publicly asked him to stop posting, call her and reconsider. Her reply was later deleted. A relationship footnote that became internet history.</p>
+          <a href="https://www.independent.co.uk/arts-entertainment/music/news/grimes-elon-musk-gender-pronoun-tweet-a9637401.html" target="_blank" rel="noreferrer">READ THE REPORT ↗</a>
+        </article>
+
+        <article className="controversy-card">
+          <span className="controversy-number">02 · KETAMINE</span>
+          <h3>A prescription, on the record.</h3>
+          <p>In a 2024 interview, Musk said he used prescribed ketamine and described its role in managing what he called a negative mental state. He denied abusing the drug. The site reports his own account, not a diagnosis or a claim of illegal use.</p>
+          <a href="https://www.reuters.com/business/healthcare-pharmaceuticals/musk-defends-his-ketamine-use-beneficial-investors-new-video-2024-03-18/" target="_blank" rel="noreferrer">READ REUTERS ↗</a>
+        </article>
+
+        <article className="controversy-card">
+          <span className="controversy-number">03 · FAMILY RIFT</span>
+          <h3>Vivian Wilson, on her own terms.</h3>
+          <p>Musk's transgender daughter, Vivian Wilson, has publicly rejected his account of their relationship. In 2024, he repeatedly deadnamed and misgendered her in an interview while making claims about her transition. Vivian publicly pushed back. Her identity is not a debate prompt.</p>
+          <a href="https://www.nme.com/news/music/elon-musks-transgender-daughter-vivian-responds-to-fathers-comments-on-woke-mind-virus-grimes-shows-support-3778277" target="_blank" rel="noreferrer">READ THE REPORT ↗</a>
+        </article>
+
+        <article className="controversy-card">
+          <span className="controversy-number">04 · THE COURT DOCKET</span>
+          <h3>Ashley St. Clair and the custody case.</h3>
+          <p>St. Clair, a conservative influencer and the mother of one of Musk's children, pursued a public legal dispute over parentage and custody. The lawyers said the case was resolved after a Manhattan court appearance on December 11, 2026. The terms, including custody and financial support, remain private. Claims about payments and a proposed NDA are attributed to St. Clair; Musk disputed parts of her account.</p>
+          <a href="https://www.modernfamilylaw.com/resources/articles/elon-musk-custody-case-resolved/" target="_blank" rel="noreferrer">READ THE CASE SUMMARY ↗</a>
+        </article>
+
+        <article className="controversy-card">
+          <span className="controversy-number">05 · THE BABY BOOM PROJECT</span>
+          <h3>Pronatalism, at billionaire scale.</h3>
+          <p>Musk has repeatedly urged people to have more children. Wall Street Journal reporting also described him encouraging employees to have children and offering to be a sperm donor. That is not the same as proving he paid people to conceive; the distinction matters.</p>
+          <a href="https://www.pulitzer.org/node/staff-wall-street-journal-22" target="_blank" rel="noreferrer">READ THE REPORTING ↗</a>
+        </article>
+
+        <article className="controversy-card">
+          <span className="controversy-number">06 · WORKPLACE CULTURE</span>
+          <h3>Sexism allegations at SpaceX.</h3>
+          <p>Eight former engineers sued SpaceX, alleging they were fired after raising concerns about sexual harassment, discrimination and Musk's sexually charged public comments. These are allegations in a lawsuit, not a blanket judicial finding.</p>
+          <a href="https://www.investing.com/news/economy/spacex-sued-by-engineers-fired-after-accusing-elon-musk-of-sexism-3481791" target="_blank" rel="noreferrer">READ REUTERS' REPORT ↗</a>
+        </article>
+
+        <article className="controversy-card sam-card">
+          <span className="controversy-number">07 · THE ALTmanMUSK FLIPPENING</span>
+          <h3>From co-founders to courtroom rivals.</h3>
+          <p>Musk sued OpenAI and Sam Altman over the company's shift from its original nonprofit structure. In 2026, the case was dismissed after the jury found it had been filed too late. Musk said he would appeal; the rivalry remains very much part of the public record.</p>
+          <a href="https://apnews.com/article/0b9b0bfaffe96f2c930341f52dfe4f8c" target="_blank" rel="noreferrer">READ AP NEWS ↗</a>
+        </article>
+      </section>
+
+      <p className="editorial-note"><strong>EDITOR'S NOTE</strong> We distinguish public statements, reported events, allegations and court outcomes. A claim made in litigation is not automatically a proven fact. Children's privacy is off-limits; this page covers adult public conduct and documented proceedings only.</p>
+
       <section className="sources-section" id="sources">
         <div className="section-heading">
-          <div><span className="eyebrow">04 / RECEIPTS</span><h2>Show your sources.</h2></div>
+          <div><span className="eyebrow">05 / RECEIPTS</span><h2>Show your sources.</h2></div>
           <p>Claims are deliberately conservative. Uncertain dates stay labeled uncertain.</p>
         </div>
         <div className="source-list">
