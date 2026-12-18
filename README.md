@@ -18,7 +18,7 @@ Reference date: **18 December 2026**.
 | Longest relationship | Justine Wilson: approx. 12–13 years | Nick Sivo: approx. 9 years |
 | Longest marriage | Justine Wilson: 8 years (2000–2008) | Oliver Mulherin: approx. 3 years (married in 2023) |
 
-These are estimates, not precision measurements. Musk and Justine Wilson reportedly resumed dating in the mid-1990s; the exact start date is not established here. Sam Altman and Nick Sivo were reported to have dated for nine years. Altman and Oliver Mulherin met in 2015, but that is **not** treated as their relationship start date. Their wedding took place in 2023; the exact date is not used to manufacture a day-level counter.
+These are estimates, not precision measurements. Musk and Justine Wilson reportedly resumed dating in the mid-1990s; the exact start date is not established here. Sam Altman and Nick Sivo were reported to have dated for nine years. Altman and Oliver Mulherin met in 2015, but that is **not** treated as their relationship start date. Their wedding took place in 2023; the public announcement followed in January 2024. We do not manufacture a day-level counter from an imprecise date.
 
 ## Methodology and caveats
 
@@ -38,7 +38,23 @@ These are estimates, not precision measurements. Musk and Justine Wilson reporte
 - [Business Insider: Sam Altman loves being married](https://www.businessinsider.com/sam-altman-shares-details-of-his-marriage-2024-3) — Altman said the wedding had occurred a couple of months before the January 2024 news.
 - [Sam Altman biography (Wikipedia)](https://en.wikipedia.org/wiki/Sam_Altman) — reports the nine-year relationship with Nick Sivo. This is a secondary reference; replace with a stronger primary source if one becomes available.
 
-## Development
+## GitHub Pages deployment
+
+The site is exported as static files and published at:
+
+**https://danimesq.github.io/ALTMANMUSKFLIPPENING/**
+
+Every push to `main` runs the GitHub Actions workflow in `.github/workflows/deploy.yml`, builds the site, and deploys the `out/` directory to GitHub Pages.
+
+One-time repository setup:
+
+1. Open **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Save. The workflow handles subsequent deployments automatically.
+
+GitHub Pages is static hosting: server-side Next.js features and API routes are not available. Keep the site compatible with static export.
+
+## Local development
 
 Requires Node.js 20.9+.
 
@@ -49,9 +65,11 @@ npm run dev
 
 Open http://localhost:3000.
 
+To test the production export locally:
+
 ```bash
 npm run build
-npm start
+npx serve out
 ```
 
-The app is a standard Next.js App Router project and can be deployed to Vercel.
+The local development server uses the domain root. The GitHub Actions production build automatically applies the repository subpath.
